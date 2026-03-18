@@ -12,10 +12,8 @@ web-sys = { version = "0.3.83", features = ["DataTransfer"] }
 gloo = { version = "0.11.0", features = ["storage"]}
 gloo-net = "0.6.0"
 yew_icons = { version = "0.9.0", features = ["lucide"] }
-openapi-gen = "0.3.1"
 serde = "1.0.228"
 serde_json = "1.0.149"
-serde_with = "3.18.0"
 regex = "1.12.3"
 wasm-bindgen = "0.2.114"
 wasm-bindgen-futures = "0.4.64"
