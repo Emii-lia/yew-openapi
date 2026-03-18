@@ -1,0 +1,6 @@
+.Profile {
+  @apply flex items-center justify-center w-full h-full min-h-screen;
+  &__footer {
+    @apply flex items-center justify-end;
+  }
+}
