@@ -1,0 +1,10 @@
+#!/bin/fish
+
+openapi-generator-cli generate \
+  -i "http://localhost:3000/api-docs/openapi.json" \
+  -g rust \
+  -o src/openapi \
+  --skip-validate-spec && \
+rm -rf src/models && \
+cp -r src/openapi/src/models src/ && \
+rm -rf src/openapi
