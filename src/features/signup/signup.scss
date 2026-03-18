@@ -1,0 +1,15 @@
+.Signup {
+  @apply w-full h-full min-h-screen flex items-center justify-center bg-primary-50;
+  &__form {
+    @apply flex flex-col gap-6;
+    .signup-input-group {
+      @apply grid gap-2;
+      .signup-input-label {
+        @apply text-sm font-semibold;
+      }
+    }
+  }
+  .signup-submit {
+    @apply w-full;
+  }
+}
